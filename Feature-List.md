@@ -17,3 +17,8 @@
 * Logged in users can edit their bookings.
 * Logged in users can delete their bookings.
 
+## Reviews
+* Logged in users can create a review for a spot.
+* Logged in users can edit their reviews.
+* Logged in users can delete their reviews.
+
